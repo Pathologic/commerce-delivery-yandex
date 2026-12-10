@@ -154,9 +154,9 @@ class Api
             for ($i = 1; $i <= $item['count']; $i++) {
                 $items[] = [
                     'weight_gross' => (int) $item['meta']['weight'],
-                    'dx'           => (int) round($item['meta']['length'] / 10),
-                    'dy'           => (int) round($item['meta']['width'] / 10),
-                    'dz'           => (int) round($item['meta']['height'] / 10),
+                    'dx'           => (int) round($item['meta']['length']),
+                    'dy'           => (int) round($item['meta']['width']),
+                    'dz'           => (int) round($item['meta']['height']),
                 ];
             }
         }
